@@ -1,0 +1,331 @@
+{
+  "last_update": "15.04.2026",
+  "nazov": "Cenník medeného drôtu pre vinutie",
+  "polozky": [
+    {
+      "priemer": "0,09",
+      "cena_trieda_1": "40,36",
+      "cena_trieda_2": "43,10"
+    },
+    {
+      "priemer": "0,10",
+      "cena_trieda_1": "38,78",
+      "cena_trieda_2": "41,44"
+    },
+    {
+      "priemer": "0,11",
+      "cena_trieda_1": "37,50",
+      "cena_trieda_2": "39,82"
+    },
+    {
+      "priemer": "0,12",
+      "cena_trieda_1": "36,78",
+      "cena_trieda_2": "39,01"
+    },
+    {
+      "priemer": "0,13",
+      "cena_trieda_1": "36,78",
+      "cena_trieda_2": "39,01"
+    },
+    {
+      "priemer": "0,14",
+      "cena_trieda_1": "35,39",
+      "cena_trieda_2": "37,41"
+    },
+    {
+      "priemer": "0,15",
+      "cena_trieda_1": "35,03",
+      "cena_trieda_2": "36,99"
+    },
+    {
+      "priemer": "0,16",
+      "cena_trieda_1": "34,30",
+      "cena_trieda_2": "36,19"
+    },
+    {
+      "priemer": "0,17",
+      "cena_trieda_1": "33,33",
+      "cena_trieda_2": "35,05"
+    },
+    {
+      "priemer": "0,18",
+      "cena_trieda_1": "33,31",
+      "cena_trieda_2": "35,05"
+    },
+    {
+      "priemer": "0,19",
+      "cena_trieda_1": "32,54",
+      "cena_trieda_2": "34,18"
+    },
+    {
+      "priemer": "0,20",
+      "cena_trieda_1": "29,73",
+      "cena_trieda_2": "30,51"
+    },
+    {
+      "priemer": "0,212",
+      "cena_trieda_1": "29,55",
+      "cena_trieda_2": "30,24"
+    },
+    {
+      "priemer": "0,22",
+      "cena_trieda_1": "29,14",
+      "cena_trieda_2": "29,79"
+    },
+    {
+      "priemer": "0,236",
+      "cena_trieda_1": "28,75",
+      "cena_trieda_2": "29,41"
+    },
+    {
+      "priemer": "0,24",
+      "cena_trieda_1": "28,53",
+      "cena_trieda_2": "29,18"
+    },
+    {
+      "priemer": "0,25",
+      "cena_trieda_1": "28,19",
+      "cena_trieda_2": "28,90"
+    },
+    {
+      "priemer": "0,26",
+      "cena_trieda_1": "27,65",
+      "cena_trieda_2": "28,33"
+    },
+    {
+      "priemer": "0,27",
+      "cena_trieda_1": "27,65",
+      "cena_trieda_2": "28,33"
+    },
+    {
+      "priemer": "0,28",
+      "cena_trieda_1": "27,18",
+      "cena_trieda_2": "27,63"
+    },
+    {
+      "priemer": "0,30",
+      "cena_trieda_1": "26,93",
+      "cena_trieda_2": "27,42"
+    },
+    {
+      "priemer": "0,32",
+      "cena_trieda_1": "26,80",
+      "cena_trieda_2": "27,30"
+    },
+    {
+      "priemer": "0,34",
+      "cena_trieda_1": "26,80",
+      "cena_trieda_2": "27,30"
+    },
+    {
+      "priemer": "0,35",
+      "cena_trieda_1": "26,64",
+      "cena_trieda_2": "27,00"
+    },
+    {
+      "priemer": "0,36",
+      "cena_trieda_1": "26,64",
+      "cena_trieda_2": "27,00"
+    },
+    {
+      "priemer": "0,375",
+      "cena_trieda_1": "26,64",
+      "cena_trieda_2": "27,00"
+    },
+    {
+      "priemer": "0,40",
+      "cena_trieda_1": "26,26",
+      "cena_trieda_2": "26,61"
+    },
+    {
+      "priemer": "0,425",
+      "cena_trieda_1": "26,26",
+      "cena_trieda_2": "26,61"
+    },
+    {
+      "priemer": "0,45",
+      "cena_trieda_1": "26,16",
+      "cena_trieda_2": "26,34"
+    },
+    {
+      "priemer": "0,475",
+      "cena_trieda_1": "26,16",
+      "cena_trieda_2": "26,34"
+    },
+    {
+      "priemer": "0,48",
+      "cena_trieda_1": "26,16",
+      "cena_trieda_2": "26,34"
+    },
+    {
+      "priemer": "0,50",
+      "cena_trieda_1": "25,47",
+      "cena_trieda_2": "25,87"
+    },
+    {
+      "priemer": "0,52",
+      "cena_trieda_1": "25,47",
+      "cena_trieda_2": "25,87"
+    },
+    {
+      "priemer": "0,53",
+      "cena_trieda_1": "25,30",
+      "cena_trieda_2": "25,68"
+    },
+    {
+      "priemer": "0,55",
+      "cena_trieda_1": "25,10",
+      "cena_trieda_2": "25,46"
+    },
+    {
+      "priemer": "0,56",
+      "cena_trieda_1": "25,10",
+      "cena_trieda_2": "25,46"
+    },
+    {
+      "priemer": "0,58",
+      "cena_trieda_1": "25,10",
+      "cena_trieda_2": "25,46"
+    },
+    {
+      "priemer": "0,60",
+      "cena_trieda_1": "24,93",
+      "cena_trieda_2": "25,28"
+    },
+    {
+      "priemer": "0,63",
+      "cena_trieda_1": "24,85",
+      "cena_trieda_2": "25,20"
+    },
+    {
+      "priemer": "0,65",
+      "cena_trieda_1": "24,82",
+      "cena_trieda_2": "25,15"
+    },
+    {
+      "priemer": "0,67",
+      "cena_trieda_1": "24,78",
+      "cena_trieda_2": "25,12"
+    },
+    {
+      "priemer": "0,70",
+      "cena_trieda_1": "24,66",
+      "cena_trieda_2": "25,09"
+    },
+    {
+      "priemer": "0,71",
+      "cena_trieda_1": "24,66",
+      "cena_trieda_2": "24,99"
+    },
+    {
+      "priemer": "0,75",
+      "cena_trieda_1": "24,62",
+      "cena_trieda_2": "24,96"
+    },
+    {
+      "priemer": "0,80",
+      "cena_trieda_1": "24,56",
+      "cena_trieda_2": "24,90"
+    },
+    {
+      "priemer": "0,85",
+      "cena_trieda_1": "24,54",
+      "cena_trieda_2": "24,87"
+    },
+    {
+      "priemer": "0,90",
+      "cena_trieda_1": "24,63",
+      "cena_trieda_2": "24,82"
+    },
+    {
+      "priemer": "0,95",
+      "cena_trieda_1": "24,60",
+      "cena_trieda_2": "24,77"
+    },
+    {
+      "priemer": "1,00",
+      "cena_trieda_1": "24,55",
+      "cena_trieda_2": "24,72"
+    },
+    {
+      "priemer": "1,05",
+      "cena_trieda_1": "24,40",
+      "cena_trieda_2": "24,53"
+    },
+    {
+      "priemer": "1,10",
+      "cena_trieda_1": "24,36",
+      "cena_trieda_2": "24,48"
+    },
+    {
+      "priemer": "1,15",
+      "cena_trieda_1": "24,32",
+      "cena_trieda_2": "24,43"
+    },
+    {
+      "priemer": "1,20",
+      "cena_trieda_1": "24,30",
+      "cena_trieda_2": "24,41"
+    },
+    {
+      "priemer": "1,25",
+      "cena_trieda_1": "24,30",
+      "cena_trieda_2": "24,41"
+    },
+    {
+      "priemer": "1,32",
+      "cena_trieda_1": "24,28",
+      "cena_trieda_2": "24,38"
+    },
+    {
+      "priemer": "1,35",
+      "cena_trieda_1": "24,26",
+      "cena_trieda_2": "24,38"
+    },
+    {
+      "priemer": "1,40",
+      "cena_trieda_1": "24,26",
+      "cena_trieda_2": "24,37"
+    },
+    {
+      "priemer": "1,50",
+      "cena_trieda_1": "24,24",
+      "cena_trieda_2": "24,34"
+    },
+    {
+      "priemer": "1,60",
+      "cena_trieda_1": "24,22",
+      "cena_trieda_2": "24,32"
+    },
+    {
+      "priemer": "1,70",
+      "cena_trieda_1": "24,20",
+      "cena_trieda_2": "24,30"
+    },
+    {
+      "priemer": "1,80",
+      "cena_trieda_1": "-",
+      "cena_trieda_2": "24,30"
+    },
+    {
+      "priemer": "2,00",
+      "cena_trieda_1": "-",
+      "cena_trieda_2": "24,29"
+    },
+    {
+      "priemer": "2,50",
+      "cena_trieda_1": "-",
+      "cena_trieda_2": "24,58"
+    },
+    {
+      "priemer": "3,00",
+      "cena_trieda_1": "-",
+      "cena_trieda_2": "24,67"
+    },
+    {
+      "priemer": "3,50",
+      "cena_trieda_1": "-",
+      "cena_trieda_2": "24,77"
+    }
+  ]
+}

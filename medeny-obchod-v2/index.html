@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medený Obchod – Servis & Predaj | Svidník</title>
+    <meta name="description" content="Servis elektrospotrebičov, predaj Whirlpool & BEKO, medený drôt na vinutie. Jaroslav Mihalco – Svidník.">
+
+    <!-- Open Graph / sociálne siete -->
+    <meta property="og:type"        content="website">
+    <meta property="og:url"         content="https://medenyobchod.sk/">
+    <meta property="og:title"       content="Medený Obchod – Servis & Predaj | Svidník">
+    <meta property="og:description" content="Servis elektrospotrebičov, predaj Whirlpool & BEKO, medený drôt na vinutie. 30 rokov skúseností. Svidník.">
+    <meta property="og:image"       content="https://medenyobchod.sk/images/servis.webp">
+    <meta name="twitter:card"       content="summary_large_image">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://medenyobchod.sk/">
+
+    <!-- JSON-LD štruktúrované dáta (Google) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Medený Obchod – Jaroslav Mihalco",
+      "description": "Servis elektrospotrebičov, predaj Whirlpool & BEKO, medený drôt na vinutie.",
+      "url": "https://medenyobchod.sk",
+      "telephone": "+421905431995",
+      "email": "mihalco1@azet.sk",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Centrálna 423",
+        "addressLocality": "Svidník",
+        "postalCode": "089 01",
+        "addressCountry": "SK"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+          "opens": "08:00",
+          "closes": "16:00"
+        }
+      ],
+      "priceRange": "€",
+      "areaServed": ["Svidník","Stropkov","Bardejov","Medzilaborce"]
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Preload key images for fast LCP -->
+    <link rel="preload" as="image" href="images/servis.webp" type="image/webp">
+    <link rel="preload" as="image" href="images/predaj.webp" type="image/webp">
+    <link rel="preload" as="image" href="images/medeny-drot1.webp" type="image/webp">
+</head>
+<body>
+
+<!-- Navigácia -->
+<nav class="navbar" id="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="nav-logo">
+            <span class="logo-icon">⬡</span>
+            <span class="logo-text">Medený Obchod</span>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#sluzby">Služby</a></li>
+            <li><a href="predaj-spotrebicov.html">Predaj spotrebičov</a></li>
+            <li><a href="cennik-drot.html">Cenník drôtu</a></li>
+            <li><a href="#kontakt" class="nav-cta">Kontakt</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- Hero sekcia -->
+<section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+        <div class="hero-badge">Svidník</div>
+        <h1 class="hero-title">Jaroslav Mihalco<br><span>Obchod & Servis</span></h1>
+        <p class="hero-sub">Servis elektrospotrebičov · Predaj Whirlpool & BEKO · Medený drôt na vinutie</p>
+        <div class="hero-actions">
+            <a href="#kontakt" class="btn btn-primary">Kontaktujte nás</a>
+            <a href="#sluzby" class="btn btn-outline">Naše služby</a>
+        </div>
+    </div>
+    <div class="hero-scroll">
+        <span>Scrollovať nadol</span>
+        <div class="scroll-arrow"></div>
+    </div>
+</section>
+
+<!-- Trust bar -->
+<div class="trust-bar">
+    <div class="trust-bar-inner">
+        <div class="trust-item">
+            <strong>30 rokov</strong>
+            <span>skúseností</span>
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+            <strong>Svidník</strong>
+            <span>Centrálna 423</span>
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+            <strong>Okresy</strong>
+            <span>Svidník, Stropkov, Bardejov, Medzilaborce</span>
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+            <strong>Záručný</strong>
+            <span>a pozáručný servis elektrospotrebičov</span>
+        </div>
+    </div>
+</div>
+
+<!-- Služby -->
+<section id="sluzby" class="section">
+    <div class="container">
+        <div class="section-header">
+            <p class="section-label">Čo robíme</p>
+            <h2 class="section-title">Naše služby a ponuka</h2>
+        </div>
+
+        <div class="services-grid">
+
+            <!-- Servis -->
+            <div class="service-card" data-delay="0">
+                <div class="service-img-wrap">
+                    <img src="images/servis.webp" alt="Servis elektrospotrebičov" loading="lazy">
+                    <div class="service-img-overlay"></div>
+                </div>
+                <div class="service-body">
+                    <div class="service-icon">🔧</div>
+                    <h3>Servis elektrospotrebičov</h3>
+                    <p>Opravujeme práčky, sušičky, umývačky riadu, elektrické rúry a prevíjame elektromotory.</p>
+                    <div class="service-note">⚠ Chladničky a mrazničky neopravujeme</div>
+                    <div class="service-card-btn-row">
+                        <a href="#kontakt" class="btn btn-card">Objednať servis</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Predaj -->
+            <div class="service-card featured" data-delay="100">
+                <div class="service-img-wrap">
+                    <img src="images/predaj.webp" alt="Predaj spotrebičov" loading="lazy">
+                    <div class="service-img-overlay"></div>
+                </div>
+                <div class="service-body">
+                    <div class="service-icon">🏠</div>
+                    <h3>Predaj nových spotrebičov</h3>
+                    <p>Spoľahlivé modely Whirlpool a BEKO za dostupné ceny.</p>
+                    <div class="service-card-btn-row">
+                        <a href="predaj-spotrebicov.html" class="btn btn-primary-card">Zobraziť ponuku</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Medený drôt -->
+            <div class="service-card" data-delay="200">
+                <div class="service-img-wrap">
+                    <img src="images/medeny-drot1.webp" alt="Medený drôt" loading="lazy">
+                    <div class="service-img-overlay"></div>
+                </div>
+                <div class="service-body">
+                    <div class="service-icon">⚡</div>
+                    <h3>Medený drôt na vinutie</h3>
+                    <p>Kvalitný smaltovaný medený drôt na prevíjanie elektromotorov. Izolácia Triedy 1 a 2. Rôzne hrúbky.</p>
+                    <div class="service-card-btn-row">
+                        <a href="cennik-drot.html" class="btn btn-secondary-card">Cenník drôtu</a>
+                        <a href="#kontakt" class="btn btn-card">Objednať</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- O nás sekcia -->
+<section class="about-section">
+    <div class="container">
+        <div class="about-grid">
+            <div class="about-text">
+                <p class="section-label">O nás</p>
+                <h2>Rodinná firma<br>s dlhoročnou tradíciou</h2>
+                <p>Sme malá rodinná firma pôsobiaca vo Svidníku. Špecializujeme sa na servis bielej techniky, predaj nových spotrebičov za dostupné ceny a dodávku medeného drôtu pre opravovne elektromotorov.</p>
+                <p>Každá oprava je pre nás záväzok – preto si dávame zaležať na kvalite.</p>
+                <div class="about-contact">
+                    <a href="tel:+421905431995" class="contact-link">
+                        <span class="contact-icon">📞</span>
+                        <div>
+                            <small>Zavolajte nám</small>
+                            <strong>+421 905 431 995</strong>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <div class="about-features">
+                <div class="feature-item">
+                    <div class="feature-icon">✓</div>
+                    <div>
+                        <strong>Rýchly servis</strong>
+                        <p>Väčšinu opráv zvládneme do 48 hodín</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">✓</div>
+                    <div>
+                        <strong>Dovoz & montáž zadarmo</strong>
+                        <p>Pre okresy Svidník, Stropkov</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">✓</div>
+                    <div>
+                        <strong>Originálne náhradné diely</strong>
+                        <p>Používame iba certifikované komponenty</p>
+                    </div>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">✓</div>
+                    <div>
+                        <strong>Nie sme platcami DPH</strong>
+                        <p>IČO: 17212341</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Kontakt -->
+<section id="kontakt" class="section contact-section">
+    <div class="container">
+        <div class="section-header">
+            <p class="section-label">Napíšte nám</p>
+            <h2 class="section-title">Kontaktujte nás</h2>
+            <p class="section-desc">Odpoviete do 24 hodín, zvyčajne oveľa skôr.</p>
+        </div>
+
+        <div class="contact-grid">
+            <div class="contact-info">
+                <div class="info-card">
+                    <h3>Kde nás nájdete</h3>
+                    <div class="info-row">
+                        <span class="info-icon">📍</span>
+                        <div>
+                            <strong>Adresa</strong>
+                            <p>Centrálna 423<br>089 01 Svidník</p>
+                        </div>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-icon">📞</span>
+                        <div>
+                            <strong>Telefón</strong>
+                            <p><a href="tel:+421905431995">+421 905 431 995</a></p>
+                        </div>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-icon">✉️</span>
+                        <div>
+                            <strong>E-mail</strong>
+                            <p><a href="mailto:mihalco1@azet.sk">mihalco1@azet.sk</a></p>
+                        </div>
+                    </div>
+                    <div class="info-row">
+                        <span class="info-icon">🕐</span>
+                        <div>
+                            <strong>Dostupnosť</strong>
+                            <p>Po–Pi: 8:00 – 16:00<br>So: po dohode</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-wrap">
+                <form action="/.netlify/functions/contact" method="POST" class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="meno">Meno *</label>
+                            <input type="text" id="meno" name="meno" placeholder="Ján" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="priezvisko">Priezvisko *</label>
+                            <input type="text" id="priezvisko" name="priezvisko" placeholder="Novák" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="telefon">Telefón *</label>
+                            <input type="tel" id="telefon" name="telefon" placeholder="+421 900 000 000" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="jan@email.sk">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="adresa">Adresa *</label>
+                        <input type="text" id="adresa" name="adresa" placeholder="Ulica, mesto" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="typ">O čo máte záujem? *</label>
+                        <select id="typ" name="typ" required>
+                            <option value="">Vyberte typ dopytu…</option>
+                            <option value="Servis">Servis elektrospotrebičov</option>
+                            <option value="Predaj">Kúpa nového spotrebiča</option>
+                            <option value="Medený drôt">Medený drôt na vinutie</option>
+                        </select>
+                    </div>
+
+                    <div id="drot-fields" class="drot-extra" style="display:none;">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Hrúbka (mm)</label>
+                                <input type="text" name="hrubka" placeholder="napr. 1,00">
+                            </div>
+                            <div class="form-group">
+                                <label>Trieda izolácie</label>
+                                <select name="izolacia">
+                                    <option value="">Vyberte…</option>
+                                    <option value="Trieda 1">Trieda 1</option>
+                                    <option value="Trieda 2">Trieda 2</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Váha (kg)</label>
+                                <input type="text" name="vaha" placeholder="napr. 5">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="poznamka">Poznámka</label>
+                        <textarea id="poznamka" name="poznamka" rows="4" placeholder="Popíšte poruchu alebo vašu požiadavku…"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-submit" id="submitBtn">Odoslať správu →</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Google Mapa -->
+        <div class="map-wrap">
+            <iframe
+                src="https://maps.google.com/maps?q=Centr%C3%A1lna+423%2C+089+01+Svidn%C3%ADk&z=15&output=embed&hl=sk"
+                width="100%" height="320" style="border:0;" allowfullscreen=""
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                title="Poloha predajne – Medený Obchod Svidník"></iframe>
+        </div>
+    </div>
+</section>
+
+<!-- Pätica -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <span class="logo-icon">⬡</span>
+                    <span>Medený Obchod</span>
+                </div>
+                <p>Jaroslav Mihalco – Obchod a Servis<br>Centrálna 423, 089 01 Svidník</p>
+                <p class="footer-ico">IČO: 17212341 | Nie sme platcami DPH</p>
+            </div>
+            <div class="footer-links-col">
+                <h4>Služby</h4>
+                <ul>
+                    <li><a href="#sluzby">Servis spotrebičov</a></li>
+                    <li><a href="predaj-spotrebicov.html">Predaj spotrebičov</a></li>
+                    <li><a href="cennik-drot.html">Medený drôt</a></li>
+                </ul>
+            </div>
+            <div class="footer-links-col">
+                <h4>Právne</h4>
+                <ul>
+                    <li><a href="gdpr.html">GDPR</a></li>
+                    <li><a href="vop.html">Obchodné podmienky</a></li>
+                    <li><a href="https://www.soi.sk" target="_blank" rel="noopener">SOI</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact-col">
+                <h4>Kontakt</h4>
+                <p><a href="tel:+421905431995">+421 905 431 995</a></p>
+                <p><a href="mailto:mihalco1@azet.sk">mihalco1@azet.sk</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Jaroslav Mihalco Obchod a Servis. Všetky práva vyhradené.</p>
+            <p class="footer-legal-links">
+                <a href="gdpr.html">GDPR</a> · 
+                <a href="vop.html">Obchodné podmienky</a> · 
+                <a href="https://www.soi.sk" target="_blank" rel="noopener">SOI</a>
+            </p>
+        </div>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+<!-- Progress bar -->
+<div class="reading-progress" id="readingProgress" aria-hidden="true"></div>
+
+<!-- Floating – Zavolajte nám -->
+<div class="floating-cta" id="floatingCta">
+    <button class="back-top-btn" id="backTopBtn" aria-label="Späť hore" title="Späť hore">↑</button>
+    <a href="tel:+421905431995" class="float-phone-btn" aria-label="Zavolajte nám" title="Zavolajte nám">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.8a16 16 0 0 0 6 6l1.06-.98a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    </a>
+</div>
+
+<!-- Cookie consent -->
+<div class="cookie-bar" id="cookieBar" role="dialog" aria-label="Súhlas s cookies">
+    <div class="cookie-text">
+        🍪 Táto stránka používa základné cookies potrebné pre jej fungovanie.
+        <a href="/gdpr.html">Zásady ochrany osobných údajov</a>
+    </div>
+    <div class="cookie-actions">
+        <button class="cookie-ok" id="cookieAccept">Rozumiem</button>
+        <button class="cookie-dismiss" id="cookieDecline">Zavrieť</button>
+    </div>
+</div>
+
+</body>
+</html>
